@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0541-reverse-string-ii](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0633-sum-of-square-numbers](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0633-sum-of-square-numbers) |
+| [0844-backspace-string-compare](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0844-backspace-string-compare) |
 | [0977-squares-of-a-sorted-array](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0977-squares-of-a-sorted-array) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/1721-swapping-nodes-in-a-linked-list) |
 ## Math
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0844-backspace-string-compare) |
 | [1920-build-array-from-permutation](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/1929-concatenation-of-array) |
 ## String
@@ -197,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0443-string-compression) |
 | [0541-reverse-string-ii](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0844-backspace-string-compare](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0844-backspace-string-compare) |
 ## Recursion
 |  |
 | ------- |
@@ -266,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0739-daily-temperatures) |
+| [0844-backspace-string-compare](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0844-backspace-string-compare) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2487-remove-nodes-from-linked-list](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/2487-remove-nodes-from-linked-list) |
 ## Monotonic Stack
