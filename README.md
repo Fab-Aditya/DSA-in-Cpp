@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0022-generate-parentheses) |
 | [0055-jump-game](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0055-jump-game) |
 | [0152-maximum-product-subarray](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0152-maximum-product-subarray) |
+| [0392-is-subsequence](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0392-is-subsequence) |
 ## Greedy
 |  |
 | ------- |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0443-string-compression) |
 | [0541-reverse-string-ii](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -197,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0387-first-unique-character-in-a-string) |
+| [0392-is-subsequence](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0443-string-compression) |
 | [0541-reverse-string-ii](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0557-reverse-words-in-a-string-iii) |
