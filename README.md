@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0242-valid-anagram) |
+| [0389-find-the-difference](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0414-third-maximum-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0628-maximum-product-of-three-numbers) |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0389-find-the-difference) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0442-find-all-duplicates-in-an-array) |
 ## Linked List
 |  |
@@ -201,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0443-string-compression) |
 | [0541-reverse-string-ii](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0541-reverse-string-ii) |
@@ -221,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0078-subsets) |
 | [0371-sum-of-two-integers](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0371-sum-of-two-integers) |
+| [0389-find-the-difference](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0389-find-the-difference) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Backtracking
 |  |
