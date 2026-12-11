@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0844-backspace-string-compare) |
 | [0977-squares-of-a-sorted-array](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0977-squares-of-a-sorted-array) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/1721-swapping-nodes-in-a-linked-list) |
+| [3983-subsequence-after-one-replacement](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
 |  |
 | ------- |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3983-subsequence-after-one-replacement](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/3983-subsequence-after-one-replacement) |
 ## Recursion
 |  |
 | ------- |
