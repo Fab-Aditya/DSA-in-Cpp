@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0209-minimum-size-subarray-sum) |
 | [0228-summary-ranges](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0228-summary-ranges) |
 | [0239-sliding-window-maximum](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0239-sliding-window-maximum) |
+| [0347-top-k-frequent-elements](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0347-top-k-frequent-elements) |
 | [0414-third-maximum-number](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0414-third-maximum-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0456-132-pattern](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0456-132-pattern) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0347-top-k-frequent-elements) |
 | [0389-find-the-difference](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0414-third-maximum-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -147,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0142-linked-list-cycle-ii) |
 | [0242-valid-anagram](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0389-find-the-difference) |
@@ -183,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0004-median-of-two-sorted-arrays) |
+| [0347-top-k-frequent-elements](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0347-top-k-frequent-elements) |
 | [0493-reverse-pairs](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0493-reverse-pairs) |
 ## Simulation
 |  |
@@ -328,12 +332,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0387-first-unique-character-in-a-string) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0239-sliding-window-maximum) |
+| [0347-top-k-frequent-elements](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0347-top-k-frequent-elements) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -342,4 +348,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0155-min-stack) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
