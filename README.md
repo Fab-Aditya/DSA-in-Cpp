@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0414-third-maximum-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0451-sort-characters-by-frequency](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0451-sort-characters-by-frequency) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0628-maximum-product-of-three-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0977-squares-of-a-sorted-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0389-find-the-difference) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0451-sort-characters-by-frequency](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0451-sort-characters-by-frequency) |
 ## Linked List
 |  |
 | ------- |
@@ -211,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0443-string-compression) |
+| [0451-sort-characters-by-frequency](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0451-sort-characters-by-frequency) |
 | [0541-reverse-string-ii](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0844-backspace-string-compare](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0844-backspace-string-compare) |
@@ -335,11 +338,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0387-first-unique-character-in-a-string) |
+| [0451-sort-characters-by-frequency](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0451-sort-characters-by-frequency) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0347-top-k-frequent-elements) |
+| [0451-sort-characters-by-frequency](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0451-sort-characters-by-frequency) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -352,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0347-top-k-frequent-elements) |
+| [0451-sort-characters-by-frequency](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0451-sort-characters-by-frequency) |
 ## Quickselect
 |  |
 | ------- |
