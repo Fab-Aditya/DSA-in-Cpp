@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0035-search-insert-position) |
+| [0049-group-anagrams](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0075-sort-colors) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0242-valid-anagram) |
@@ -149,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0142-linked-list-cycle-ii) |
 | [0205-isomorphic-strings](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0205-isomorphic-strings) |
@@ -207,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0022-generate-parentheses) |
+| [0049-group-anagrams](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Fab-Aditya/DSA-in-Cpp/tree/master/0151-reverse-words-in-a-string) |
